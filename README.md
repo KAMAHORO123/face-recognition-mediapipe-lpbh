@@ -86,3 +86,4 @@ pip install opencv-contrib-python # Required for LBPH
 
 This pipeline works with **any number of people**.  
 Just repeat **capture → train → predict**.
+# face-recognition-mediapipe-lpbh
